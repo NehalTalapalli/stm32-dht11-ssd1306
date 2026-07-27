@@ -1,0 +1,23 @@
+# Build output
+Debug/
+Release/
+
+# Object files
+*.o
+*.d
+*.su
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+
+# IDE settings
+.settings/
+
+# Launch configurations
+*.launch
+
+# OS files
+.DS_Store
+Thumbs.db
